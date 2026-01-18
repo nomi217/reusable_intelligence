@@ -19,7 +19,7 @@
 
 *Teachers assign. Students learn. AI assists. Everyone wins.*
 
-[Live Demo](https://mystery-skills.netlify.app) | [API Health](https://reusable-intelligence.onrender.com/health) | [Report Bug](https://github.com/nomi217/reusable_intelligence/issues)
+<!-- [Live Demo](https://mystery-skills.netlify.app) | [API Health](https://reusable-intelligence.onrender.com/health) | [Report Bug](https://github.com/nomi217/reusable_intelligence/issues) -->
 
 </div>
 
@@ -52,11 +52,11 @@
 
 | Platform | URL | Status |
 |----------|-----|--------|
-| **Frontend** | [mystery-skills.netlify.app](https://mystery-skills.netlify.app) | ![Netlify](https://img.shields.io/badge/Live-00ffcc) |
-| **Backend API** | [reusable-intelligence.onrender.com](https://reusable-intelligence.onrender.com/health) | ![Render](https://img.shields.io/badge/Live-39ff14) |
+| **Frontend** | [mystery-skills.netlify.app]() | ![Netlify](https://img.shields.io/badge/Live-00ffcc) |
+| **Backend API** | [reusable-intelligence.onrender.com]() | ![Render](https://img.shields.io/badge/Live-39ff14) |
 
 ### Quick Test:
-1. Visit the [Live Demo](https://mystery-skills.netlify.app)
+1. Visit the [Live Demo]()
 2. **Register as Teacher** - Create assignments
 3. **Register as Student** (in incognito) - Complete assignments
 4. Watch real-time notifications flow between dashboards!
