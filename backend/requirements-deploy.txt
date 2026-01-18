@@ -1,0 +1,17 @@
+# Core
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+
+# AI APIs
+openai
+anthropic
+
+# HTTP Client
+httpx
+
+# Utilities
+python-dotenv
+prometheus-client
+python-json-logger

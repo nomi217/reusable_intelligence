@@ -1,0 +1,92 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model user {
+  id            String    @id
+  email         String    @unique
+  name          String
+  password      String    @default("")
+  emailVerified Boolean
+  image         String?
+  createdAt     DateTime
+  updatedAt     DateTime
+  role          String    @default("student")
+  studentId     String?   @unique
+  teacherId     String?   @unique
+  accounts      account[]
+  sessions      session[]
+}
+
+model session {
+  id        String   @id
+  expiresAt DateTime
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      user     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model account {
+  id           String    @id
+  accountId    String
+  providerId   String
+  userId       String
+  accessToken  String?
+  refreshToken String?
+  idToken      String?
+  expiresAt    DateTime?
+  user         user      @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+}
+
+model Assignment {
+  id          String    @id @default(uuid())
+  teacherId   String
+  studentId   String
+  studentName String
+  topic       String
+  level       String
+  type        String    @default("mcq")
+  questions   String
+  completed   Boolean   @default(false)
+  score       Int?
+  createdAt   DateTime  @default(now())
+  completedAt DateTime?
+  reviewed    Boolean   @default(false)
+  reviewedAt  DateTime?
+}
+
+model Notification {
+  id        String   @id @default(uuid())
+  userId    String
+  type      String
+  title     String
+  message   String
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+  metadata  String?
+}
+
+model StudentMastery {
+  id              String   @id @default(uuid())
+  studentId       String   @unique
+  overallMastery  Int      @default(0)
+  practiceMCQ     Int      @default(0)
+  codeLab         Int      @default(0)
+  assignmentMCQ   Int      @default(0)
+  assignmentCode  Int      @default(0)
+  topicScores     Json?    // Per-topic practice MCQ scores: {"python-basics": 33, ...}
+  updatedAt       DateTime @updatedAt
+}
