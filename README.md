@@ -4,7 +4,7 @@
 
 ### *The Future of AI-Powered Learning*
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Click_Here-00ffcc?style=for-the-badge&logo=netlify)](https://mystery-skills.netlify.app)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Click_Here-00ffcc?style=for-the-badge&logo=netlify)]()
 [![Backend API](https://img.shields.io/badge/API-Online-39ff14?style=for-the-badge&logo=fastapi)](https://reusable-intelligence.onrender.com/health)
 [![Python](https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python)](https://python.org)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org)
